@@ -714,3 +714,55 @@ footer{padding-bottom:28px!important}
 .specs__img{border-radius:var(--radius-sm);margin-bottom:14px;width:100%}.specs__table td{font-size:15px}.review-card__date{font-size:13px}.review-card__text{font-size:15px}.guarantees__grid{gap:10px}
 .final-cta__image{width:100%}.form-group label{font-size:14px}.form-group input{min-height:54px;font-size:16px;border-color:#cfc0af}.form-group input::placeholder{color:#857a70}.footer{font-size:14px;color:#ffffffb8}
 .faq{background:var(--clr-bg-card)}.guarantees{padding-bottom:32px}
+
+/* ---- чистовий прохід ---- */
+body{--hair:color-mix(in srgb,var(--ink) 13%,transparent)}
+h1,h2,h3,h4,strong,b,.hero__title,[class*=section-title],.section__title{font-weight:600!important}
+.hero__title{letter-spacing:-.025em!important}[class*=section-title],.section__title,[class*=order__title],.last-cta__title,.order-card__title{letter-spacing:-.015em!important}
+*,*:before,*:after{text-shadow:none}
+.btn,.btn-cta,.btn-primary{background-image:none!important;box-shadow:none!important;border-radius:12px!important;font-weight:600!important;min-height:56px;letter-spacing:0!important;transition:filter .15s,transform .15s!important}
+.btn--primary,.btn-cta:not(.btn-cta--outline),.btn-primary{background-color:var(--ac)!important;color:#fff!important}
+.btn:hover,.btn-cta:hover,.btn-primary:hover{filter:brightness(.92)}.btn:active,.btn-cta:active,.btn-primary:active{transform:scale(.98)!important}
+.btn svg,.btn-cta svg{display:none}
+.hero__title,.hero__sub,.hero__desc{text-align:left!important;max-width:none!important;width:100%}
+.hero__sub,.hero__desc{padding-left:var(--pad)!important;padding-right:var(--pad)!important}
+.hero__title{padding-left:var(--pad)!important;padding-right:var(--pad)!important}
+[class*=section-title],.section__title,[class*=section-sub],.last-block__sub,.order__title,.order__sub,.last-cta__title,.order-card__title{text-align:left!important;width:100%}
+/* ціна, знижка */
+.price-new,.hero__price-new,.order__price-new{font-weight:600!important;letter-spacing:-.02em}
+.price-sale,.price-discount,.price-badge,.discount{background:none!important;color:var(--off,#b3261e)!important;padding:0!important;border-radius:0!important;font-size:17px!important;font-weight:600!important}
+/* таймер: спокійний рядок замість плиток */
+.timer{background:none!important;box-shadow:none!important;padding:0!important;gap:12px!important;margin:0!important;justify-content:flex-start!important}
+.timer .timer__blocks{justify-content:flex-start!important;gap:12px!important}
+.timer__cell,.timer__block,.timer-block{background:none!important;box-shadow:none!important;border:0!important;padding:0!important;min-width:0!important;border-radius:0!important;display:flex!important;flex-direction:row!important;align-items:baseline!important;gap:4px}
+.timer__cell>span:first-child,.timer__num,.timer__number,.timer-block>span{color:var(--tc,var(--ink))!important;font-size:22px!important;line-height:28px!important;font-weight:600!important}
+.timer__cell small,.timer__cell em,.timer__unit,.timer__label:not(.timer>.timer__label),.timer-block em{color:var(--ts,var(--sub))!important;font-size:14px!important;opacity:1!important;margin:0!important;font-weight:400!important;text-transform:none;letter-spacing:0}
+.timer__sep,.timer-sep{display:none!important}
+.timer-label,.timer>.timer__label{text-align:left!important;color:var(--ts,var(--sub))!important;font-size:14px!important;font-weight:400!important;margin:0 0 4px!important;text-transform:none;letter-spacing:0;display:block}
+.timer-wrap,.hero__timer-wrap{text-align:left!important;margin:0!important;width:100%}
+/* залишок: звичайний рядок */
+.p-stock{position:static!important;transform:none!important;background:none!important;border:0!important;box-shadow:none!important;padding:0!important;margin:0!important;display:flex!important;justify-content:flex-start!important;max-width:none!important;color:var(--ts,var(--sub))!important;font-size:14px!important;line-height:20px;font-weight:400!important;gap:5px!important;backdrop-filter:none!important;animation:none!important;text-align:left}
+.p-stock svg,.p-stock .badge-dot{display:none}.p-stock strong{color:var(--tc,var(--ink))}
+/* картки переваг і гарантій стають одним списком */
+.rows{display:block!important;background:none!important;border:0!important;box-shadow:none!important;padding:0!important;border-radius:0!important;border-top:1px solid var(--hair)!important;margin-bottom:0!important}
+.rows>*{background:none!important;border:0!important;box-shadow:none!important;border-radius:0!important;border-bottom:1px solid var(--hair)!important;padding:16px 0!important;display:flex!important;flex-direction:row!important;align-items:flex-start!important;gap:16px!important;text-align:left!important;margin:0!important}
+.rows>*>svg,.rows>*>[class*=icon]{flex:0 0 24px!important;width:24px!important;height:24px!important;min-width:0!important;background:none!important;padding:0!important;margin:0!important;border-radius:0!important;color:var(--ac)!important}
+.rows svg{width:24px!important;height:24px!important;stroke-width:1.5!important;margin:0!important}
+/* місце під відгук видно як місце */
+.review,.review-card{background:none!important;box-shadow:none!important;border:1.5px dashed color-mix(in srgb,var(--ink) 32%,transparent)!important;border-radius:14px!important}
+.review__stars,.review-card__stars,.review-stars,.stars,.review__avatar,.review-card__avatar,.review-avatar,.review-avatar-icon{display:none!important}
+img{border-radius:0}.full{width:calc(100% + 2*var(--pad))!important;max-width:none!important;margin-left:calc(-1*var(--pad))!important;margin-right:calc(-1*var(--pad))!important;border-radius:0!important;box-shadow:none!important;overflow:hidden}.full img,img.full{border-radius:0!important;box-shadow:none!important}
+form .pick span,.order input:not(.hp){border-radius:12px!important}
+.faq summary{font-weight:500}.bar b,.bar a{font-weight:600}.bar a{border-radius:12px}
+.offer{display:grid!important;gap:16px;padding:20px var(--pad) 0!important;text-align:left!important}.offer>*{margin:0!important}
+.offer .price-row,.offer .price-block,.offer .hero__price-block,.offer .hero__price-row,.offer .order__price-row{display:flex!important;justify-content:flex-start!important;align-items:baseline!important;gap:12px!important;flex-wrap:wrap}
+.offer .price-old,.offer .hero__price-old,.offer .order__price-old{order:2}.offer .p-promo{order:3}
+.note,.offer .hero__note,.offer .hero__footnote,.offer .hero__delivery,.offer .order-delivery-note,.offer .order__note{text-align:left!important;justify-content:flex-start!important;font-size:14px!important;font-weight:400!important}
+.agree{text-align:left!important}
+.hero__note,.hero__footnote,.order-delivery-note,.order__note{text-align:left!important;justify-content:flex-start!important;font-weight:400!important}
+
+.hero{background:var(--clr-bg-alt)!important;padding:24px 0 32px!important;text-align:left!important}.hero__badge{display:none!important}.hero__desc{margin-bottom:20px!important}.hero__image{border-radius:0!important;box-shadow:none!important;max-width:none!important;margin:0!important}
+.features,.gallery,.specs,.reviews,.order-steps,.guarantees,.final-cta{padding-top:48px!important;padding-bottom:48px!important}.rows .feature-card__title,.rows .guarantee-card__text{font-size:17px!important;font-weight:600!important}.rows .feature-card__desc,.rows .guarantee-card__sub{font-size:15px!important}
+.gallery__item{border-radius:0!important;box-shadow:none!important;background:none!important}.gallery__caption{text-align:left!important;padding:12px 20px 0!important;font-weight:400!important;color:var(--sub)!important;font-size:15px!important}
+.specs__table td:last-child{font-weight:500!important}.step-item__icon{background:var(--clr-bg-card)!important;border:1.5px solid var(--ac);width:40px!important;height:40px!important;min-width:40px!important;margin-left:0}.step-item__line{left:19px!important;top:40px!important}.step-item__icon svg{width:20px!important;height:20px!important;stroke-width:1.5!important}.step-item__title{font-weight:600!important}
+.final-cta{background:var(--clr-bg-alt)!important;padding-top:0!important;text-align:left!important}.final-cta__image{border-radius:0!important;box-shadow:none!important}.final-cta__image img{aspect-ratio:8/5;object-fit:cover!important;height:auto}.final-cta .price-row{justify-content:flex-start!important;align-items:baseline!important}.final-cta .price-old,.hero .price-old{order:2}.final-cta .price-badge{margin-left:8px}.final-cta .p-stock{margin-top:16px!important}.final-cta .timer{margin-bottom:12px!important}
