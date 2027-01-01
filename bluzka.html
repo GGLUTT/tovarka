@@ -1,55 +1,322 @@
 <!doctype html>
-<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Блузка в горошок, розміри XL–5XL</title><meta name="description" content="Легка блузка вільного крою. Підбір розміру за обхватом грудей. Оплата при отриманні.">
-<meta property="og:title" content="Блузка в горошок, розміри XL–5XL"><meta property="og:description" content="Легка блузка вільного крою. Підбір розміру за обхватом грудей. Оплата при отриманні."><meta property="og:image" content="https://gglutt.github.io/tovarka/bluzka-s.webp"><meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23222'/%3E%3Cpath d='M9 12h14l-1.5 11h-11zM12.500 12a3.500 3.500 0 0 1 7 0' fill='none' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="base.css"><style>@font-face{font-family:Montserrat;src:url(montserrat-cyrillic.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+2116}@font-face{font-family:Montserrat;src:url(montserrat-latin.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+02BC,U+2000-206F,U+20AC}@font-face{font-family:Playfair;src:url(playfair-display-cyrillic.woff2) format("woff2");font-weight:400 900;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+2116}@font-face{font-family:Playfair;src:url(playfair-display-latin.woff2) format("woff2");font-weight:400 900;font-display:swap;unicode-range:U+0000-00FF,U+02BC,U+2000-206F,U+20AC}:root{--body:Montserrat;--head:Playfair;--hw:500;--ls:-.02em;--bg:#fff;--alt:#f6eef0;--card:#fff;--ink:#231a1d;--mut:#6f5d63;--line:#e8dadd;--line2:#bfa5ac;--accent:#8c1d40;--on:#fff;--r:0;--r2:0}
-h1{font-size:clamp(42px,12vw,76px);line-height:1}h2{font-size:clamp(32px,8vw,50px)}
-.hero{padding:0 0 44px}.hero .pic{margin:0 -20px}.hero .pic img{aspect-ratio:4/5;object-position:60% 50%}.hero .tx{padding-top:26px}.hero .l{margin:14px 0 20px;color:var(--mut)}
-.fit{display:grid;gap:20px}.fit input{width:100%;height:60px;font-size:22px;border:0;border-bottom:2px solid var(--ink);background:none}.fit output{display:block;font:500 clamp(28px,7vw,40px)/1.15 Playfair;margin-top:18px;min-height:1.2em}
-.tbl{overflow-x:auto}.tbl table{width:100%;min-width:430px;border-collapse:collapse;font-variant-numeric:tabular-nums}.tbl th,.tbl td{padding:13px 8px;text-align:left;border-bottom:1px solid var(--line)}.tbl th{font-size:14px;color:var(--mut);font-weight:600}.tbl tr.on td{background:var(--accent);color:#fff}
-.duo{display:grid;grid-template-columns:1fr 1fr;gap:10px}.duo img{aspect-ratio:3/4;object-fit:cover}
-@media(min-width:860px){.hero{padding:0}.hero .w{width:100%;grid-template-columns:1fr 1fr;gap:0}.hero .pic{margin:0}.hero .pic img{height:min(800px,92vh);aspect-ratio:auto}.hero .tx{padding:40px max(40px,calc((100vw - 1120px)/2)) 40px 64px}.duo{gap:24px}}</style></head><body>
-<p class="demo">Приклад: товар і ціни умовні. <a href="index.html">Усі шаблони</a></p>
-<section class="hero"><div class="w"><div class="pic"><img data-hero src="bluzka-1.webp" alt="Жінка в чорній блузці в білий горошок" width="1000" height="1000" fetchpriority="high"></div><div class="tx"><h1>Горошок, що пасує вашій фігурі</h1><p class="l">Вільний крій від грудей, рукав три чверті. Розміри від XL до 5XL.</p><fieldset class="opts"><legend>Розмір</legend><label><input type="radio" name="opth" data-opt value="XL" checked><span>XL</span></label><label><input type="radio" name="opth" data-opt value="2XL"><span>2XL</span></label><label><input type="radio" name="opth" data-opt value="3XL"><span>3XL</span></label><label><input type="radio" name="opth" data-opt value="4XL"><span>4XL</span></label><label><input type="radio" name="opth" data-opt value="5XL"><span>5XL</span></label></fieldset><div class="price"><b data-price></b><s data-old></s><i data-off></i></div><div class="timer" aria-live="off">Ціна діє ще <span></span></div><a class="btn" href="#order">Замовити блузку</a><ul class="trust"><li>Оплата при отриманні</li><li>Доставка Новою поштою, 1–3 дні</li><li>Обмін і повернення 14 днів</li></ul></div></div></section><section class="alt"><div class="w split top"><div class="fit"><div><h2>Знайдіть свій розмір</h2><label for="bust">Обхват грудей, см</label><input id="bust" type="number" inputmode="numeric" min="80" max="140" placeholder="102"><output for="bust" aria-live="polite"></output></div></div><div class="tbl"><table><thead><tr><th>Розмір</th><th>Плечі</th><th>Груди</th><th>Довжина</th><th>Рукав</th></tr></thead><tbody><tr data-s="XL" data-b="98"><td><b>XL</b></td><td>40</td><td>98</td><td>59</td><td>39</td></tr><tr data-s="2XL" data-b="102"><td><b>2XL</b></td><td>41,2</td><td>102</td><td>60</td><td>39,8</td></tr><tr data-s="3XL" data-b="106"><td><b>3XL</b></td><td>42,4</td><td>106</td><td>61</td><td>40,6</td></tr><tr data-s="4XL" data-b="110"><td><b>4XL</b></td><td>43,6</td><td>110</td><td>62</td><td>41,4</td></tr><tr data-s="5XL" data-b="114"><td><b>5XL</b></td><td>44,8</td><td>114</td><td>63</td><td>42,2</td></tr></tbody></table></div></div></section>
-<section><div class="w"><h2>На роботу, в гості, на прогулянку</h2><div class="duo"><img src="bluzka-4.webp" alt="Блузка спереду" loading="lazy" width="1000" height="1000"><img src="bluzka-3.webp" alt="Блузка ззаду, видно рукав" loading="lazy" width="1000" height="984"></div></div></section><section><div class="w split"><div class="pic desk2"><img src="bluzka-2.webp" alt="Блузка крупним планом" loading="lazy" width="800" height="800"></div><div><h2>Про тканину</h2><table class="specs"><tr><td class="mut">Матеріал</td><td>м’який трикотаж</td></tr><tr><td class="mut">Рукав</td><td>три чверті</td></tr><tr><td class="mut">Крій</td><td>вільний, розширений донизу</td></tr><tr><td class="mut">Прання</td><td>до 30 °C</td></tr><tr><td class="mut">Розміри</td><td>XL–5XL</td></tr></table></div></div></section><section class="alt"><div class="w"><h2>Відгуки</h2><div class="rev"><article><b>Місце для відгуку</b><p class="mut">Сюди стане справжній відгук покупця: текст, ім’я та місто.</p></article><article><b>Місце для фото</b><p class="mut">Фото від покупця працює краще за будь-який текст.</p></article><article><b>Місце для відео</b><p class="mut">Коротке відео з розпакуванням або товаром у роботі.</p></article></div></div></section><section><div class="w"><h2>Як замовити</h2><ol class="how"><li><h3>Залиште заявку</h3><p class="mut">Потрібні лише ім’я та телефон</p></li><li><h3>Підтвердьте замовлення</h3><p class="mut">Менеджер зателефонує й уточнить місто</p></li><li><h3>Заберіть посилку</h3><p class="mut">На пошті або в поштоматі</p></li><li><h3>Оплатіть</h3><p class="mut">Після огляду товару</p></li></ol></div></section><section><div class="w"><h2>Часті питання</h2><details><summary>А якщо розмір не підійде?</summary><p>Обміняйте протягом 14 днів: бирка має бути на місці, річ не ношена.</p></details><details><summary>Тканина тягнеться?</summary><p>Так, це трикотаж. Якщо ви між двома розмірами, беріть більший для вільної посадки.</p></details><details><summary>Чи просвічується?</summary><p>Основна частина щільна, рукав тонший. Це видно на фото ззаду.</p></details></div></section><section class="alt" id="order"><div class="w split top"><div><h2>Оберіть розмір і замовте</h2><div class="timer" aria-live="off">Ціна діє ще <span></span></div><div class="price"><b data-price></b><s data-old></s><i data-off></i></div><ul class="trust"><li>Оплата при отриманні</li><li>Доставка Новою поштою, 1–3 дні</li><li>Обмін і повернення 14 днів</li></ul></div><form class="order" method="post"><fieldset class="opts"><legend>Розмір</legend><label><input type="radio" name="optf" data-opt value="XL" checked><span>XL</span></label><label><input type="radio" name="optf" data-opt value="2XL"><span>2XL</span></label><label><input type="radio" name="optf" data-opt value="3XL"><span>3XL</span></label><label><input type="radio" name="optf" data-opt value="4XL"><span>4XL</span></label><label><input type="radio" name="optf" data-opt value="5XL"><span>5XL</span></label></fieldset><div class="qty">Кількість<div><button type="button" data-q="-1" aria-label="Менше">−</button><output>1</output><button type="button" data-q="1" aria-label="Більше">+</button></div></div><label class="fld"><span>Ім’я</span><input name="name" autocomplete="name" maxlength="60" required><small>Напишіть, як до вас звертатися</small></label><label class="fld"><span>Телефон</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+38 0__ ___ __ __" maxlength="20" required><small>Перевірте номер, має бути 10 цифр: 0XX XXX XX XX</small></label><input name="site" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px"><div class="sum">Разом<b data-sum></b></div><button class="btn" type="submit">Замовити блузку</button><p class="fail" role="alert">Заявка не відправилась. Спробуйте ще раз або зателефонуйте нам.</p><p class="agree">Натискаючи кнопку, ви погоджуєтеся з <a href="policy.html">політикою конфіденційності</a></p></form></div></section><footer><div class="w"><p>Продавець: назва ФОП, код, телефон, адреса</p><p><a href="policy.html">Політика конфіденційності</a></p></div></footer><div class="bar"><b data-price></b><a class="btn" href="#order">Замовити блузку</a></div>
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Блузка великих розмірів, XL–5XL</title><meta name="description" content="Вільний крій, м’який трикотаж. Оплата при отриманні.">
+<meta property="og:title" content="Блузка великих розмірів, XL–5XL"><meta property="og:description" content="Вільний крій, м’який трикотаж. Оплата при отриманні."><meta property="og:image" content="https://gglutt.github.io/tovarka/bluzka-main.webp"><meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%238c5459'/%3E%3Cpath d='M9 12h14l-1.5 11h-11zM12.5 12a3.5 3.5 0 0 1 7 0' fill='none' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="bluzka.css"></head><body>
+<p class="demo">Приклад: товар, ціна й залишок умовні. <a href="index.html">Усі шаблони</a></p>
+<section class="hero" id="top">
+<h1 class="hero__title">Блузка<br/>великих розмірів</h1>
+<p class="hero__sub">Вільний крій для пишних форм. Носіть із задоволенням щодня</p>
+<div class="hero__img-wrap">
+<img alt="Чорна блузка в білий горошок, вигляд спереду" class="hero__img" data-hero="" fetchpriority="high" height="960" src="bluzka-main.webp" width="960"/>
+<div class="hero__discount-badge p-promo">−<span data-sale=""></span>%</div>
+</div>
+<div class="hero__content">
+<div class="hero__price-row">
+<div class="hero__price-old">
+<span data-price-old=""></span> <span data-currency=""></span>
+</div>
+<div class="hero__price-new">
+<span data-price-new=""></span> <span data-currency=""></span>
+</div>
+</div>
+<div class="hero__badge p-stock">
+<svg aria-hidden="true" fill="none" height="14" viewbox="0 0 24 24" width="14"><circle cx="12" cy="12" r="10" stroke="#c0392b" stroke-width="2"></circle><path d="M12 7v5l3 3" stroke="#c0392b" stroke-linecap="round" stroke-width="2"></path></svg> Залишилось <strong data-stock="">7</strong> шт. за акцією </div>
+<div class="timer" id="hero-timer">
+<div class="timer__label">Акція закінчується через:</div>
+<div class="timer__blocks">
+<div class="timer__cell"><span data-h="">00</span><em>годин</em></div>
+<div class="timer__sep">:</div>
+<div class="timer__cell"><span data-m="">00</span><em>хвилин</em></div>
+<div class="timer__sep">:</div>
+<div class="timer__cell"><span data-s="">00</span><em>секунд</em></div>
+</div>
+</div>
+<a class="btn btn--primary btn--full" data-first="" href="#order">Замовити зі знижкою</a>
+</div>
+</section>
+<section class="advantages">
+<h2 class="section-title">Чому її обирають</h2>
+<div class="advantages__photo-wrap">
+<img alt="Блузка ззаду" class="advantages__photo" height="945" loading="lazy" src="bluzka-1.webp" width="960"/>
+</div>
+<div class="advantages__grid">
+<div class="adv-card">
+<div class="adv-card__icon">
+<svg aria-hidden="true" fill="none" height="28" viewbox="0 0 24 24" width="28"><path d="M12 21C12 21 4 13.5 4 8.5C4 5.46 6.46 3 9.5 3C11.04 3 12.42 3.62 13.41 4.62L12 6L10.59 4.62C9.6 3.62 8.22 3 6.68 3" stroke="#b0757a" stroke-linecap="round" stroke-width="1.8"></path><path d="M12 6l1.41-1.38C14.4 3.62 15.78 3 17.32 3C20.36 3 22 5.46 22 8.5C22 13.5 12 21 12 21Z" stroke="#b0757a" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path></svg>
+</div>
+<h3>Для пишних форм</h3>
+<p>Розкльошений крій не обтягує живіт і стегна</p>
+</div>
+<div class="adv-card">
+<div class="adv-card__icon">
+<svg aria-hidden="true" fill="none" height="28" viewbox="0 0 24 24" width="28"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" stroke="#b0757a" stroke-linejoin="round" stroke-width="1.8"></path></svg>
+</div>
+<h3>М’яка тканина</h3>
+<p>Дихає і тримає форму після прання</p>
+</div>
+<div class="adv-card">
+<div class="adv-card__icon">
+<svg aria-hidden="true" fill="none" height="28" viewbox="0 0 24 24" width="28"><rect height="14" rx="2" stroke="#b0757a" stroke-width="1.8" width="20" x="2" y="7"></rect><path d="M16 7V5C16 3.89 15.11 3 14 3H10C8.89 3 8 3.89 8 5V7" stroke="#b0757a" stroke-linecap="round" stroke-width="1.8"></path></svg>
+</div>
+<h3>На щодень</h3>
+<p>Для роботи, прогулянки й свята</p>
+</div>
+<div class="adv-card">
+<div class="adv-card__icon">
+<svg aria-hidden="true" fill="none" height="28" viewbox="0 0 24 24" width="28"><path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="#b0757a" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path></svg>
+</div>
+<h3>Швидка доставка</h3>
+<p>По Україні за 1–3 дні, оплата при отриманні</p>
+</div>
+</div>
+</section>
+<section class="product">
+<h2 class="section-title">Про товар</h2>
+<div class="product__photos">
+<img alt="Блузка з рукавом три чверті" class="product__photo" height="960" loading="lazy" src="bluzka-sec.webp" width="960"/>
+</div>
+<div class="product__desc">
+<p>Блузку пошито саме для пишних форм. У вільному силуеті зручно весь день, а дрібний горошок і розкльошений низ роблять образ легшим.</p>
+<p>Пасує до штанів, спідниці та джинсів.</p>
+</div>
+<div class="specs">
+<h3 class="specs__title">Характеристики</h3>
+<div class="specs__table">
+<div class="specs__row">
+<span class="specs__key">Комплектація</span>
+<span class="specs__val">1 блузка</span>
+</div>
+<div class="specs__row">
+<span class="specs__key">Розміри</span>
+<span class="specs__val">XL–5XL</span>
+</div>
+<div class="specs__row">
+<span class="specs__key">Матеріал</span>
+<span class="specs__val">М’який трикотаж</span>
+</div>
+<div class="specs__row">
+<span class="specs__key">Догляд</span>
+<span class="specs__val">Прання до 30 °C</span>
+</div>
+</div>
+</div>
+</section>
+<section class="size-chart">
+<h2 class="section-title">Розмірна сітка</h2><div class="chest"><label for="chest">Обхват грудей, см</label><input id="chest" inputmode="numeric" max="140" min="70" placeholder="105" type="number"/><output for="chest" id="chest-out">Впишіть, і ми підкажемо розмір</output></div>
+<div class="size-chart__wrap">
+<table class="size-table">
+<thead>
+<tr>
+<th>Розмір</th>
+<th>Плечі, см</th>
+<th>Груди, см</th>
+<th>Довжина, см</th>
+<th>Рукав, см</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>XL</td><td>40</td><td>98</td><td>59</td><td>39</td></tr>
+<tr><td>2XL</td><td>41.2</td><td>102</td><td>60</td><td>39.8</td></tr>
+<tr><td>3XL</td><td>42.4</td><td>106</td><td>61</td><td>40.6</td></tr>
+<tr><td>4XL</td><td>43.6</td><td>110</td><td>62</td><td>41.4</td></tr>
+<tr><td>5XL</td><td>44.8</td><td>114</td><td>63</td><td>42.2</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+<section class="reviews">
+<h2 class="section-title">Відгуки покупчинь</h2>
+<div class="reviews__list">
+<div class="review-card">
+<div class="review-card__head">
+<div class="review-card__avatar">
+<svg aria-hidden="true" fill="none" height="40" viewbox="0 0 40 40" width="40"><circle cx="20" cy="20" fill="#f2dde0" r="20"></circle><circle cx="20" cy="16" fill="#c9979d" r="7"></circle><ellipse cx="20" cy="34" fill="#c9979d" rx="11" ry="7"></ellipse></svg>
+</div>
+<div>
+<div class="review-card__name">Ім’я покупця</div>
+<div class="review-card__stars">
+<svg aria-hidden="true" fill="#e8a87c" height="14" viewbox="0 0 24 24" width="14"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
+<svg aria-hidden="true" fill="#e8a87c" height="14" viewbox="0 0 24 24" width="14"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
+<svg aria-hidden="true" fill="#e8a87c" height="14" viewbox="0 0 24 24" width="14"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
+<svg aria-hidden="true" fill="#e8a87c" height="14" viewbox="0 0 24 24" width="14"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
+<svg aria-hidden="true" fill="#e8a87c" height="14" viewbox="0 0 24 24" width="14"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
+</div>
+</div>
+</div>
+<p class="review-card__text">Сюди ставимо справжній відгук вашого покупця: що сподобалось і як швидко приїхало.</p>
+<img alt="Блузка на жінці в повний зріст" class="review-card__photo" height="530" loading="lazy" src="bluzka-rev.webp" width="598"/>
+</div>
+<div class="review-card">
+<div class="review-card__head">
+<div class="review-card__avatar">
+<svg aria-hidden="true" fill="none" height="40" viewbox="0 0 40 40" width="40"><circle cx="20" cy="20" fill="#f2dde0" r="20"></circle><circle cx="20" cy="16" fill="#c9979d" r="7"></circle><ellipse cx="20" cy="34" fill="#c9979d" rx="11" ry="7"></ellipse></svg>
+</div>
+<div>
+<div class="review-card__name">Ім’я покупця</div>
+<div class="review-card__stars">
+<svg aria-hidden="true" fill="#e8a87c" height="14" viewbox="0 0 24 24" width="14"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
+<svg aria-hidden="true" fill="#e8a87c" height="14" viewbox="0 0 24 24" width="14"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
+<svg aria-hidden="true" fill="#e8a87c" height="14" viewbox="0 0 24 24" width="14"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
+<svg aria-hidden="true" fill="#e8a87c" height="14" viewbox="0 0 24 24" width="14"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
+<svg aria-hidden="true" fill="#e8a87c" height="14" viewbox="0 0 24 24" width="14"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
+</div>
+</div>
+</div>
+<p class="review-card__text">Фото від покупця переконує найкраще. Попросіть його в листуванні після доставки.</p>
+</div>
+</div>
+<a class="btn btn--primary btn--full" href="#order" style="margin-top:24px;">Замовити зараз</a>
+</section>
+<section class="how">
+<h2 class="section-title">Як зробити замовлення</h2>
+<div class="how__steps">
+<div class="how__step">
+<div class="how__step-icon">
+<svg aria-hidden="true" fill="none" height="30" viewbox="0 0 24 24" width="30"><path d="M9 12h6M9 16h4M7 4H5C3.89 4 3 4.89 3 6V20C3 21.11 3.89 22 5 22H19C20.11 22 21 21.11 21 20V6C21 4.89 20.11 4 19 4H17M9 4C9 3.45 9.45 3 10 3H14C14.55 3 15 3.45 15 4V6H9V4Z" stroke="#b0757a" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path></svg>
+</div>
+<div class="how__step-num">1</div>
+<h4>Заявка</h4>
+<p>Залиште ім’я, телефон і розмір</p>
+</div>
+<div class="how__connector"></div>
+<div class="how__step">
+<div class="how__step-icon">
+<svg aria-hidden="true" fill="none" height="30" viewbox="0 0 24 24" width="30"><path d="M20.01 15.38C18.78 15.38 17.59 15.18 16.48 14.82C16.13 14.7 15.74 14.79 15.47 15.06L13.9 17.03C11.07 15.68 8.42 13.13 7.01 10.2L8.96 8.54C9.23 8.26 9.31 7.87 9.2 7.52C8.83 6.41 8.64 5.22 8.64 3.99C8.64 3.45 8.19 3 7.65 3H4.19C3.65 3 3 3.24 3 3.99C3 13.28 10.73 21 20.01 21C20.72 21 21 20.37 21 19.82V16.37C21 15.83 20.55 15.38 20.01 15.38Z" stroke="#b0757a" stroke-linejoin="round" stroke-width="1.8"></path></svg>
+</div>
+<div class="how__step-num">2</div>
+<h4>Дзвінок</h4>
+<p>Менеджер допоможе з розміром і підтвердить замовлення</p>
+</div>
+<div class="how__connector"></div>
+<div class="how__step">
+<div class="how__step-icon">
+<svg aria-hidden="true" fill="none" height="30" viewbox="0 0 24 24" width="30"><path d="M1 3H3L3.4 5M5 13H19L23 5H3.4M5 13L3.4 5M5 13L2.71 15.29C2.08 15.92 2.52 17 3.41 17H19M19 17C17.9 17 17 17.9 17 19C17 20.1 17.9 21 19 21C20.1 21 21 20.1 21 19C21 17.9 20.1 17 19 17ZM9 19C9 20.1 8.1 21 7 21C5.9 21 5 20.1 5 19C5 17.9 5.9 17 7 17C8.1 17 9 17.9 9 19Z" stroke="#b0757a" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path></svg>
+</div>
+<div class="how__step-num">3</div>
+<h4>Доставка</h4>
+<p>Новою поштою за 1–3 дні по всій Україні</p>
+</div>
+<div class="how__connector"></div>
+<div class="how__step">
+<div class="how__step-icon">
+<svg aria-hidden="true" fill="none" height="30" viewbox="0 0 24 24" width="30"><rect height="14" rx="2" stroke="#b0757a" stroke-width="1.8" width="20" x="2" y="5"></rect><path d="M2 10H22" stroke="#b0757a" stroke-width="1.8"></path></svg>
+</div>
+<div class="how__step-num">4</div>
+<h4>Оплата</h4>
+<p>При отриманні, коли побачите товар</p>
+</div>
+</div>
+<div class="guarantees">
+<div class="guarantee-item">
+<div class="guarantee-item__icon">
+<svg aria-hidden="true" fill="none" height="26" viewbox="0 0 24 24" width="26"><path d="M12 2L4 5V11C4 15.42 7.5 19.57 12 21C16.5 19.57 20 15.42 20 11V5L12 2Z" stroke="#b0757a" stroke-linejoin="round" stroke-width="1.8"></path><path d="M9 12L11 14L15 10" stroke="#b0757a" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path></svg>
+</div>
+<div>
+<strong>Огляд до оплати</strong>
+<p>Відкрийте посилку на пошті й перевірте товар, перш ніж платити</p>
+</div>
+</div>
+<div class="guarantee-item">
+<div class="guarantee-item__icon">
+<svg aria-hidden="true" fill="none" height="26" viewbox="0 0 24 24" width="26"><path d="M3 10H13V14H3V10ZM13 10H21V14H13V10Z" stroke="#b0757a" stroke-linejoin="round" stroke-width="1.8"></path><path d="M3 14V18H21V14" stroke="#b0757a" stroke-linejoin="round" stroke-width="1.8"></path><path d="M3 10V6H21V10" stroke="#b0757a" stroke-linejoin="round" stroke-width="1.8"></path></svg>
+</div>
+<div>
+<strong>Оплата при отриманні</strong>
+<p>Без передоплати. Платите, коли товар уже у вас у руках</p>
+</div>
+</div>
+<div class="guarantee-item">
+<div class="guarantee-item__icon">
+<svg aria-hidden="true" fill="none" height="26" viewbox="0 0 24 24" width="26"><path d="M4 4H20V16H4V4ZM4 16L8 20H16L20 16" stroke="#b0757a" stroke-linejoin="round" stroke-width="1.8"></path><path d="M12 8V12M12 12L10 10M12 12L14 10" stroke="#b0757a" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path></svg>
+</div>
+<div>
+<strong>Повернення 14 днів</strong>
+<p>Не підійшов розмір? Обміняйте або поверніть протягом 14 днів</p>
+</div>
+</div>
+</div>
+</section>
+<section class="faq section-faq"><h2 class="section-title">Часті питання</h2><div><details><summary>А якщо не вгадаю з розміром?</summary><p>Обміняйте протягом 14 днів. Менеджер теж підкаже розмір телефоном.</p></details><details><summary>Чи просвічує тканина?</summary><p>Ні, тканина щільна. Напівпрозорі лише рукави, це видно на фото ззаду.</p></details><details><summary>Як прати?</summary><p>При 30 °C, навиворіт, без відбілювача.</p></details></div></section><section class="order" id="order">
+<div class="order__inner">
+<img alt="Чорна блузка в білий горошок, вигляд спереду" class="order__img" data-hero="" height="960" loading="lazy" src="bluzka-main.webp" width="960"/>
+<div class="order__badge p-stock">
+<svg aria-hidden="true" fill="none" height="14" viewbox="0 0 24 24" width="14"><circle cx="12" cy="12" r="10" stroke="#c0392b" stroke-width="2"></circle><path d="M12 7v5l3 3" stroke="#c0392b" stroke-linecap="round" stroke-width="2"></path></svg> Залишилось <strong data-stock="">7</strong> шт. за акцією </div>
+<h2 class="order__title">Оформити замовлення</h2>
+<p class="order__sub">Оберіть розмір, решту уточнимо телефоном</p>
+<div class="order__price-row">
+<div class="order__price-old">
+<span data-price-old=""></span> <span data-currency=""></span>
+</div>
+<div class="order__price-new">
+<span data-price-new=""></span> <span data-currency=""></span>
+</div>
+</div>
+<div class="timer" id="order-timer">
+<div class="timer__label">Акція закінчується через:</div>
+<div class="timer__blocks">
+<div class="timer__cell"><span data-h="">00</span><em>годин</em></div>
+<div class="timer__sep">:</div>
+<div class="timer__cell"><span data-m="">00</span><em>хвилин</em></div>
+<div class="timer__sep">:</div>
+<div class="timer__cell"><span data-s="">00</span><em>секунд</em></div>
+</div>
+</div>
+<form class="order" method="post"><fieldset class="pick"><legend>Розмір</legend><div><label><input checked="" name="opt0" type="radio" value="XL"/><span>XL</span></label><label><input name="opt0" type="radio" value="2XL"/><span>2XL</span></label><label><input name="opt0" type="radio" value="3XL"/><span>3XL</span></label><label><input name="opt0" type="radio" value="4XL"/><span>4XL</span></label><label><input name="opt0" type="radio" value="5XL"/><span>5XL</span></label></div></fieldset>
+<div class="form-group">
+<label for="name0">Ваше ім’я</label>
+<input aria-label="Ваше ім’я" autocomplete="name" id="name0" maxlength="60" name="name" placeholder="Як до вас звертатися" required="" type="text"/><span class="err">Напишіть, як до вас звертатися</span>
+</div>
+<div class="form-group">
+<label for="phone0">Номер телефону</label>
+<input aria-label="Номер телефону" autocomplete="tel" id="phone0" inputmode="tel" name="phone" placeholder="+380 __ ___ __ __" required="" type="tel"/><span class="err">Перевірте номер: потрібно 10 цифр, наприклад 067 123 45 67</span>
+</div>
+<input aria-hidden="true" autocomplete="off" class="hp" name="site" tabindex="-1"/><button class="btn btn--primary btn--full" type="submit">Замовити зі знижкою</button><p class="fail" hidden="" role="alert">Заявка не відправилась. Спробуйте ще раз або зателефонуйте нам.</p><p class="agree">Натискаючи кнопку, ви погоджуєтесь із <a href="policy.html">політикою конфіденційності</a></p>
+</form>
+<p class="order__note">
+<svg aria-hidden="true" fill="none" height="14" viewbox="0 0 24 24" width="14"><path d="M12 2L4 5V11C4 15.42 7.5 19.57 12 21C16.5 19.57 20 15.42 20 11V5L12 2Z" stroke="#b0757a" stroke-width="1.8"></path></svg> Оплата при отриманні, без передоплати </p>
+</div>
+</section>
+<footer class="footer"><p>Продавець: назва ФОП, код, телефон, адреса</p><p><a href="policy.html">Політика конфіденційності</a></p></footer>
+
+<div class="bar"><div><s class="price-old"><span data-price-old></span> <span data-currency></span></s><b><span data-price-new></span> <span data-currency></span></b></div><a href="#order">Замовити</a></div>
 <script>
-/* НАЛАШТУВАННЯ ТОВАРУ: назва, ID, ціна. promoEnd: дата кінця акції, напр. "2027-01-31T23:59"; "sunday" = до кінця тижня; "" = без акції.
-   endpoint: "order.php" вмикає відправку в Telegram і CRM. pixel: номер пікселя Meta. */
+/* НАЛАШТУВАННЯ ТОВАРУ. price і old: нова і стара ціна. stock: скільки справді лишилось (0 ховає напис).
+   promoEnd: справжня дата кінця акції, наприклад "2027-01-31T23:59:59" ("sunday" = найближча неділя, "" = без акції).
+   endpoint: "order.php", коли сайт на хостингу. pixel: номер пікселя Meta. */
 window.SHOP={
  "id": "TV-105",
  "name": "Блузка в горошок",
  "price": 799,
- "old": 1190,
+ "old": 1290,
  "currency": "грн",
+ "stock": 7,
  "promoEnd": "sunday",
  "endpoint": "",
  "pixel": "",
- "options": {
-  "list": [
-   {
-    "name": "XL",
-    "id": "TV-105-XL"
-   },
-   {
-    "name": "2XL",
-    "id": "TV-105-2XL"
-   },
-   {
-    "name": "3XL",
-    "id": "TV-105-3XL"
-   },
-   {
-    "name": "4XL",
-    "id": "TV-105-4XL"
-   },
-   {
-    "name": "5XL",
-    "id": "TV-105-5XL"
-   }
-  ]
- }
+ "options": [
+  {
+   "name": "XL",
+   "id": "TV-105-XL"
+  },
+  {
+   "name": "2XL",
+   "id": "TV-105-2XL"
+  },
+  {
+   "name": "3XL",
+   "id": "TV-105-3XL"
+  },
+  {
+   "name": "4XL",
+   "id": "TV-105-4XL"
+  },
+  {
+   "name": "5XL",
+   "id": "TV-105-5XL"
+  }
+ ]
 };
 </script>
-<script src="app.js"></script><script>(function(){var i=document.getElementById('bust'),o=document.querySelector('.fit output'),r=[].slice.call(document.querySelectorAll('.tbl tbody tr'));i.oninput=function(){var v=parseFloat(i.value),m=null;r.forEach(function(t){t.classList.remove('on');if(!m&&v<=+t.dataset.b)m=t});if(!v||v<80){o.textContent='';return}if(!m){o.textContent='Більше за 5XL, уточніть у менеджера';return}m.classList.add('on');o.textContent='Ваш розмір '+m.dataset.s;pickOption(m.dataset.s)}})()</script>
-</body></html>
+<script src="lend.js"></script></body></html>

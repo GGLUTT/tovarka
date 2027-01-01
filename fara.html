@@ -1,33 +1,306 @@
 <!doctype html>
-<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>LED-фара для авто, мото і квадроцикла</title><meta name="description" content="Додаткова світлодіодна фара в металевому корпусі. Оплата при отриманні.">
-<meta property="og:title" content="LED-фара для авто, мото і квадроцикла"><meta property="og:description" content="Додаткова світлодіодна фара в металевому корпусі. Оплата при отриманні."><meta property="og:image" content="https://gglutt.github.io/tovarka/fara-s.webp"><meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23222'/%3E%3Cpath d='M9 12h14l-1.5 11h-11zM12.500 12a3.500 3.500 0 0 1 7 0' fill='none' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="base.css"><style>@font-face{font-family:Oswald;src:url(oswald-cyrillic.woff2) format("woff2");font-weight:200 700;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+2116}@font-face{font-family:Oswald;src:url(oswald-latin.woff2) format("woff2");font-weight:200 700;font-display:swap;unicode-range:U+0000-00FF,U+02BC,U+2000-206F,U+20AC}:root{--head:Oswald;--hw:700;--tt:uppercase;--ls:0;--bg:#0b0c0d;--alt:#141618;--card:#1b1e21;--ink:#f4f5f5;--mut:#a7adb2;--line:#2c3135;--line2:#4b5359;--accent:#ffd21f;--on:#111;--r:4px;--r2:4px;--err:#ff9b8a}
-h1{font-size:clamp(46px,14vw,92px);line-height:.98}h2{font-size:clamp(34px,9vw,56px)}
-.hero{padding:0;position:relative;overflow:hidden}.hero .ph img{aspect-ratio:1;object-fit:cover}.hero .tx{padding:26px 0 44px}.hero .l{font-size:18px;color:var(--mut);margin-top:14px}
-.hero h1 em{font-style:normal;color:var(--accent)}
-.use{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line)}.use div{background:var(--bg);padding:22px 18px}.use p{color:var(--mut);font-size:15px;margin-top:6px}
-.wide{padding:0}.wide img{max-height:640px;object-fit:cover}.white img{background:#fff;aspect-ratio:1;object-fit:contain}
-.lamp{position:relative;border-radius:4px;overflow:hidden}.lamp img{aspect-ratio:1;object-fit:cover;transition:filter .35s}.lamp.off img{filter:brightness(.34) saturate(.6)}.lamp button{position:absolute;left:16px;right:16px;bottom:16px;min-height:54px;border:0;border-radius:4px;background:#fff;color:#111;font-weight:800;cursor:pointer}
-@media(min-width:860px){.hero .ph{position:absolute;inset:0 0 0 38%}.hero .ph img{width:100%;height:100%;aspect-ratio:auto}.hero .ph:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0b0c0d,transparent 50%)}.hero .tx{position:relative;padding:90px 0}.use{grid-template-columns:repeat(4,1fr)}}</style></head><body>
-<p class="demo">Приклад: товар і ціни умовні. <a href="index.html">Усі шаблони</a></p>
-<section class="hero"><div class="ph"><img data-hero src="fara-1.webp" alt="Увімкнена LED-фара під дощем" width="1000" height="1000" fetchpriority="high"></div><div class="w"><div class="tx"><h1>Дорогу видно. <em>Навіть у дощ.</em></h1><p class="l">Додаткова LED-фара на 4 лінзи. Металевий корпус і кронштейн у комплекті.</p><div class="price"><b data-price></b><s data-old></s><i data-off></i></div><div class="timer" aria-live="off">Ціна діє ще <span></span></div><a class="btn" href="#order">Замовити фару</a><ul class="trust"><li>Оплата при отриманні</li><li>Доставка Новою поштою, 1–3 дні</li><li>Обмін і повернення 14 днів</li></ul></div></div></section><section><div class="w split"><div class="lamp off" id="lamp"><img src="fara-3.webp" alt="Мотоцикл із додатковими фарами на нічній дорозі" loading="lazy" width="1000" height="1000"><button type="button" aria-pressed="false">Увімкнути світло</button></div><div><h2>Різницю видно одразу</h2><p class="mut" style="font-size:18px">Штатне світло часто не дістає до узбіччя. Додаткова фара підсвічує те, що ви звикли вгадувати: ями, гілки, край дороги.</p></div></div></section>
-<section class="alt"><div class="w"><h2>Куди ставлять</h2><div class="use"><div><h3>Авто</h3><p>На бампер або багажник</p></div><div><h3>Мотоцикл</h3><p>На дуги, парою</p></div><div><h3>Квадроцикл</h3><p>На раму спереду</p></div><div><h3>Техніка</h3><p>Робоче світло ззаду чи збоку</p></div></div></div></section>
-<section class="wide"><img src="fara-2.webp" alt="Пара фар із кронштейнами" loading="lazy" width="1000" height="1000"></section><section><div class="w split"><div class="pic desk2 white"><img src="fara-4.webp" alt="Креслення фари з розмірами" loading="lazy" width="800" height="800"></div><div><h2>Технічні дані</h2><table class="specs"><tr><td class="mut">Корпус</td><td>78 × 78 мм</td></tr><tr><td class="mut">Глибина</td><td>74 мм</td></tr><tr><td class="mut">Висота з кріпленням</td><td>122 мм</td></tr><tr><td class="mut">Джерело світла</td><td>4 світлодіоди з лінзами</td></tr><tr><td class="mut">Матеріал</td><td>алюмінієвий сплав</td></tr><tr><td class="mut">У наборі</td><td>фара і кронштейн</td></tr></table></div></div></section><section class="alt"><div class="w"><h2>Відгуки</h2><div class="rev"><article><b>Місце для відгуку</b><p class="mut">Сюди стане справжній відгук покупця: текст, ім’я та місто.</p></article><article><b>Місце для фото</b><p class="mut">Фото від покупця працює краще за будь-який текст.</p></article><article><b>Місце для відео</b><p class="mut">Коротке відео з розпакуванням або товаром у роботі.</p></article></div></div></section><section><div class="w"><h2>Як замовити</h2><ol class="how"><li><h3>Залиште заявку</h3><p class="mut">Потрібні лише ім’я та телефон</p></li><li><h3>Підтвердьте замовлення</h3><p class="mut">Менеджер зателефонує й уточнить місто</p></li><li><h3>Заберіть посилку</h3><p class="mut">На пошті або в поштоматі</p></li><li><h3>Оплатіть</h3><p class="mut">Після огляду товару</p></li></ol></div></section><section><div class="w"><h2>Часті питання</h2><details><summary>Це одна фара чи пара?</summary><p>Ціна за одну. Для пари оберіть кількість 2, сума порахується сама.</p></details><details><summary>Чи можна встановити самому?</summary><p>Кронштейн кріпиться на один болт. Підключення краще довірити електрику, якщо не робили цього раніше.</p></details><details><summary>Чи можна їздити з нею в місті?</summary><p>Це додаткове світло. На дорогах загального користування вмикайте його за правилами, щоб не сліпити інших.</p></details></div></section><section class="alt" id="order"><div class="w split top"><div><h2>Замовте фару зараз</h2><div class="timer" aria-live="off">Ціна діє ще <span></span></div><div class="price"><b data-price></b><s data-old></s><i data-off></i></div><ul class="trust"><li>Оплата при отриманні</li><li>Доставка Новою поштою, 1–3 дні</li><li>Обмін і повернення 14 днів</li></ul></div><form class="order" method="post"><div class="qty">Кількість<div><button type="button" data-q="-1" aria-label="Менше">−</button><output>1</output><button type="button" data-q="1" aria-label="Більше">+</button></div></div><label class="fld"><span>Ім’я</span><input name="name" autocomplete="name" maxlength="60" required><small>Напишіть, як до вас звертатися</small></label><label class="fld"><span>Телефон</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+38 0__ ___ __ __" maxlength="20" required><small>Перевірте номер, має бути 10 цифр: 0XX XXX XX XX</small></label><input name="site" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px"><div class="sum">Разом<b data-sum></b></div><button class="btn" type="submit">Замовити фару</button><p class="fail" role="alert">Заявка не відправилась. Спробуйте ще раз або зателефонуйте нам.</p><p class="agree">Натискаючи кнопку, ви погоджуєтеся з <a href="policy.html">політикою конфіденційності</a></p></form></div></section><footer><div class="w"><p>Продавець: назва ФОП, код, телефон, адреса</p><p><a href="policy.html">Політика конфіденційності</a></p></div></footer><div class="bar"><b data-price></b><a class="btn" href="#order">Замовити фару</a></div>
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>LED-фара для авто, мото і спецтехніки</title><meta name="description" content="Чотири лінзи, алюмінієвий корпус, захист від води. Оплата при отриманні.">
+<meta property="og:title" content="LED-фара для авто, мото і спецтехніки"><meta property="og:description" content="Чотири лінзи, алюмінієвий корпус, захист від води. Оплата при отриманні."><meta property="og:image" content="https://gglutt.github.io/tovarka/fara-main.webp"><meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23a65f33'/%3E%3Cpath d='M9 12h14l-1.5 11h-11zM12.5 12a3.5 3.5 0 0 1 7 0' fill='none' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="fara.css"></head><body>
+<p class="demo">Приклад: товар, ціна й залишок умовні. <a href="index.html">Усі шаблони</a></p>
+<section class="hero" id="hero">
+<div class="hero__badge">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" viewbox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg> Акція цього тижня </div>
+<h1 class="hero__title">Яскраве світло на будь-якій дорозі</h1>
+<p class="hero__desc">Універсальна LED-фара для авто, мото і спецтехніки</p>
+<div class="hero__image">
+<img alt="LED-фара світить під дощем" data-hero="" fetchpriority="high" height="960" src="fara-main.webp" width="960"/>
+</div>
+<div class="timer">
+<div class="timer__block">
+<div class="timer__number" data-h="">00</div>
+<div class="timer__label">годин</div>
+</div>
+<div class="timer__block">
+<div class="timer__number" data-m="">00</div>
+<div class="timer__label">хвилин</div>
+</div>
+<div class="timer__block">
+<div class="timer__number" data-s="">00</div>
+<div class="timer__label">секунд</div>
+</div>
+</div>
+<div class="price-row">
+<span class="price-old"><span data-price-old=""></span> <span data-currency=""></span></span>
+<span class="price-new"><span data-price-new=""></span> <span data-currency=""></span></span>
+</div>
+<div class="price-badge p-promo">−<span data-sale=""></span>%</div>
+<a class="btn-cta" data-first="" href="#order"> Замовити зараз <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" viewbox="0 0 24 24"><line x1="5" x2="19" y1="12" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+</a>
+<div class="stock-badge p-stock">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><line x1="12" x2="12" y1="8" y2="12"></line><line x1="12" x2="12.01" y1="16" y2="16"></line></svg> Залишилось <strong data-stock="">6</strong> шт. за акцією </div>
+</section>
+<section class="features">
+<h2 class="section-title">Чому саме ця фара</h2>
+<p class="section-subtitle">Потужне світло в міцному корпусі</p>
+<div class="features__grid">
+<div class="feature-card">
+<div class="feature-card__icon">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><circle cx="12" cy="12" r="5"></circle><line x1="12" x2="12" y1="1" y2="3"></line><line x1="12" x2="12" y1="21" y2="23"></line><line x1="4.22" x2="5.64" y1="4.22" y2="5.64"></line><line x1="18.36" x2="19.78" y1="18.36" y2="19.78"></line><line x1="1" x2="3" y1="12" y2="12"></line><line x1="21" x2="23" y1="12" y2="12"></line><line x1="4.22" x2="5.64" y1="19.78" y2="18.36"></line><line x1="18.36" x2="19.78" y1="5.64" y2="4.22"></line></svg>
+</div>
+<div>
+<div class="feature-card__title">Яскраве світло</div>
+<div class="feature-card__desc">Чотири лінзи рівно освітлюють дорогу навіть у повній темряві</div>
+</div>
+</div>
+<div class="feature-card">
+<div class="feature-card__icon">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+</div>
+<div>
+<div class="feature-card__title">Захист від води</div>
+<div class="feature-card__desc">Алюмінієвий корпус не боїться дощу, пилу й вібрації</div>
+</div>
+</div>
+<div class="feature-card">
+<div class="feature-card__icon">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><rect height="13" rx="2" ry="2" width="15" x="1" y="3"></rect><path d="M16 8l5-3v13l-5-3z"></path></svg>
+</div>
+<div>
+<div class="feature-card__title">Для будь-якої техніки</div>
+<div class="feature-card__desc">Авто, мотоцикли, вантажівки, квадроцикли, трактори</div>
+</div>
+</div>
+<div class="feature-card">
+<div class="feature-card__icon">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+</div>
+<div>
+<div class="feature-card__title">Економить енергію</div>
+<div class="feature-card__desc">Світлодіоди беруть менше струму й служать довше за звичайні лампи</div>
+</div>
+</div>
+</div>
+</section>
+<section class="gallery">
+<h2 class="section-title">Фара в роботі</h2>
+<p class="section-subtitle">Ставиться на будь-яку техніку</p>
+<div class="gallery__grid">
+<div class="gallery__item">
+<img alt="Дві фари світять на нічну дорогу" height="960" loading="lazy" src="fara-sec.webp" width="960"/>
+<div class="gallery__caption">Дві фари світять на нічну дорогу</div>
+</div>
+</div>
+</section>
+<section class="specs">
+<h2 class="section-title">Характеристики</h2>
+<p class="section-subtitle">Усе, що треба знати про товар</p><img alt="Фара з чотирьох боків: лінзи, корпус і кріплення" class="specs__img" height="600" loading="lazy" src="fara-1.webp" width="600"/>
+<table class="specs__table">
+<tr>
+<td>Комплектація</td>
+<td>1 фара і кріплення</td>
+</tr>
+<tr>
+<td>Джерело світла</td>
+<td>LED, 4 лінзи</td>
+</tr>
+<tr>
+<td>Матеріал корпусу</td>
+<td>Алюмінієвий сплав</td>
+</tr>
+<tr>
+<td>Захист</td>
+<td>Від води й пилу</td>
+</tr>
+<tr>
+<td>Підходить для</td>
+<td>Авто, мото, вантажівки, квадроцикли, спецтехніка</td>
+</tr>
+<tr>
+<td>Встановлення</td>
+<td>Універсальне кріплення</td>
+</tr>
+</table>
+</section>
+<section class="reviews">
+<h2 class="section-title">Відгуки покупців</h2>
+<p class="section-subtitle">Тут будуть справжні відгуки ваших покупців</p>
+<div class="reviews__list">
+<div class="review-card">
+<div class="review-card__header">
+<div class="review-card__avatar">І</div>
+<div>
+<div class="review-card__name">Ім’я покупця</div>
+<div class="review-card__date">Дата покупки</div>
+</div>
+</div>
+<div class="review-card__stars">
+<svg aria-hidden="true" fill="currentColor" viewbox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+<svg aria-hidden="true" fill="currentColor" viewbox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+<svg aria-hidden="true" fill="currentColor" viewbox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+<svg aria-hidden="true" fill="currentColor" viewbox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+<svg aria-hidden="true" fill="currentColor" viewbox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+</div>
+<div class="review-card__text">Сюди ставимо справжній відгук вашого покупця: що сподобалось і як швидко приїхало.</div>
+</div>
+<div class="review-card">
+<div class="review-card__header">
+<div class="review-card__avatar">І</div>
+<div>
+<div class="review-card__name">Ім’я покупця</div>
+<div class="review-card__date">Дата покупки</div>
+</div>
+</div>
+<div class="review-card__stars">
+<svg aria-hidden="true" fill="currentColor" viewbox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+<svg aria-hidden="true" fill="currentColor" viewbox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+<svg aria-hidden="true" fill="currentColor" viewbox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+<svg aria-hidden="true" fill="currentColor" viewbox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+<svg aria-hidden="true" fill="currentColor" viewbox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+</div>
+<div class="review-card__text">Фото від покупця переконує найкраще. Попросіть його в листуванні після доставки.</div>
+<div class="review-card__photo">
+<img alt="Мотоцикл із фарою на ґрунтовій дорозі" height="960" loading="lazy" src="fara-rev.webp" width="960"/>
+</div>
+</div>
+</div>
+<a class="btn-cta" href="#order" style="margin-top:24px;"> Замовити зараз <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" viewbox="0 0 24 24"><line x1="5" x2="19" y1="12" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+</a>
+</section>
+<section class="order-steps">
+<h2 class="section-title">Як зробити замовлення</h2>
+<p class="section-subtitle">Чотири прості кроки</p>
+<div class="steps__list">
+<div class="step-item">
+<div class="step-item__icon">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" x2="8" y1="13" y2="13"></line><line x1="16" x2="8" y1="17" y2="17"></line></svg>
+</div>
+<div class="step-item__content">
+<div class="step-item__title">Залиште заявку</div>
+<div class="step-item__desc">Заповніть форму, це 30 секунд</div>
+</div>
+<div class="step-item__line"></div>
+</div>
+<div class="step-item">
+<div class="step-item__icon">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+</div>
+<div class="step-item__content">
+<div class="step-item__title">Ми зателефонуємо</div>
+<div class="step-item__desc">Менеджер уточнить деталі й адресу</div>
+</div>
+<div class="step-item__line"></div>
+</div>
+<div class="step-item">
+<div class="step-item__icon">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><rect height="13" rx="2" ry="2" width="15" x="1" y="3"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+</div>
+<div class="step-item__content">
+<div class="step-item__title">Швидка доставка</div>
+<div class="step-item__desc">Новою поштою за 1–3 дні по всій Україні</div>
+</div>
+<div class="step-item__line"></div>
+</div>
+<div class="step-item">
+<div class="step-item__icon">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><rect height="16" rx="2" ry="2" width="22" x="1" y="4"></rect><line x1="1" x2="23" y1="10" y2="10"></line></svg>
+</div>
+<div class="step-item__content">
+<div class="step-item__title">Оплата при отриманні</div>
+<div class="step-item__desc">Спершу оглядаєте товар, потім платите готівкою чи карткою</div>
+</div>
+</div>
+</div>
+</section>
+<section class="guarantees">
+<h2 class="section-title">Купуйте спокійно</h2>
+<p class="section-subtitle">Ви нічим не ризикуєте</p>
+<div class="guarantees__grid">
+<div class="guarantee-card">
+<div class="guarantee-card__icon">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><rect height="16" rx="2" ry="2" width="22" x="1" y="4"></rect><line x1="1" x2="23" y1="10" y2="10"></line></svg>
+</div>
+<div>
+<div class="guarantee-card__text">Оплата при отриманні</div>
+<div class="guarantee-card__sub">Без передоплати, платите після огляду</div>
+</div>
+</div>
+<div class="guarantee-card">
+<div class="guarantee-card__icon">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+</div>
+<div>
+<div class="guarantee-card__text">Огляд до оплати</div>
+<div class="guarantee-card__sub">Відкрийте посилку на пошті й перевірте товар, перш ніж платити</div>
+</div>
+</div>
+<div class="guarantee-card">
+<div class="guarantee-card__icon">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><polyline points="1 4 1 10 7 10"></polyline><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"></path></svg>
+</div>
+<div>
+<div class="guarantee-card__text">Повернення 14 днів</div>
+<div class="guarantee-card__sub">Не підійшло? Поверніть або обміняйте протягом 14 днів</div>
+</div>
+</div>
+</div>
+</section>
+<section class="faq section-faq"><h2 class="section-title">Часті питання</h2><div><details><summary>На що її можна поставити?</summary><p>На авто, мотоцикл, квадроцикл, трактор або вантажівку. Кріплення універсальне, є в комплекті.</p></details><details><summary>Чи боїться вона дощу?</summary><p>Ні, корпус захищений від води й пилу.</p></details><details><summary>Чи потрібен майстер?</summary><p>Якщо ви вже під’єднували додаткове світло, впораєтесь самі. Якщо ні, краще звернутися до електрика.</p></details></div></section><section class="final-cta" id="order">
+<div class="final-cta__image">
+<img alt="LED-фара світить під дощем" data-hero="" height="960" loading="lazy" src="fara-main.webp" width="960"/>
+</div>
+<h2 class="section-title">Замовте просто зараз</h2>
+<p class="section-subtitle">За спеціальною ціною зі знижкою</p>
+<div class="timer">
+<div class="timer__block">
+<div class="timer__number" data-h="">00</div>
+<div class="timer__label">годин</div>
+</div>
+<div class="timer__block">
+<div class="timer__number" data-m="">00</div>
+<div class="timer__label">хвилин</div>
+</div>
+<div class="timer__block">
+<div class="timer__number" data-s="">00</div>
+<div class="timer__label">секунд</div>
+</div>
+</div>
+<div class="price-row">
+<span class="price-old"><span data-price-old=""></span> <span data-currency=""></span></span>
+<span class="price-new"><span data-price-new=""></span> <span data-currency=""></span></span>
+</div>
+<div class="price-badge p-promo">−<span data-sale=""></span>%</div>
+<div class="form-wrapper">
+<form class="order" method="post">
+<div class="form-group">
+<label for="name0">Ваше ім’я</label>
+<input aria-label="Ваше ім’я" autocomplete="name" id="name0" maxlength="60" name="name" placeholder="Як до вас звертатися" required="" type="text"/><span class="err">Напишіть, як до вас звертатися</span>
+</div>
+<div class="form-group">
+<label for="phone0">Номер телефону</label>
+<input aria-label="Номер телефону" autocomplete="tel" id="phone0" inputmode="tel" name="phone" placeholder="+380 __ ___ __ __" required="" type="tel"/><span class="err">Перевірте номер: потрібно 10 цифр, наприклад 067 123 45 67</span>
+</div>
+<input aria-hidden="true" autocomplete="off" class="hp" name="site" tabindex="-1"/><button class="btn-cta" type="submit"> Оформити замовлення <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" viewbox="0 0 24 24"><line x1="5" x2="19" y1="12" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+</button><p class="fail" hidden="" role="alert">Заявка не відправилась. Спробуйте ще раз або зателефонуйте нам.</p><p class="agree">Натискаючи кнопку, ви погоджуєтесь із <a href="policy.html">політикою конфіденційності</a></p>
+</form>
+</div>
+<div class="stock-badge p-stock">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><line x1="12" x2="12" y1="8" y2="12"></line><line x1="12" x2="12.01" y1="16" y2="16"></line></svg> Залишилось <strong data-stock="">6</strong> шт. за акцією </div>
+</section>
+<footer class="footer"><p>Продавець: назва ФОП, код, телефон, адреса</p><p><a href="policy.html">Політика конфіденційності</a></p></footer>
+
+<div class="bar"><div><s class="price-old"><span data-price-old></span> <span data-currency></span></s><b><span data-price-new></span> <span data-currency></span></b></div><a href="#order">Замовити</a></div>
 <script>
-/* НАЛАШТУВАННЯ ТОВАРУ: назва, ID, ціна. promoEnd: дата кінця акції, напр. "2027-01-31T23:59"; "sunday" = до кінця тижня; "" = без акції.
-   endpoint: "order.php" вмикає відправку в Telegram і CRM. pixel: номер пікселя Meta. */
+/* НАЛАШТУВАННЯ ТОВАРУ. price і old: нова і стара ціна. stock: скільки справді лишилось (0 ховає напис).
+   promoEnd: справжня дата кінця акції, наприклад "2027-01-31T23:59:59" ("sunday" = найближча неділя, "" = без акції).
+   endpoint: "order.php", коли сайт на хостингу. pixel: номер пікселя Meta. */
 window.SHOP={
  "id": "TV-103",
  "name": "LED-фара 4 лінзи",
  "price": 549,
  "old": 890,
  "currency": "грн",
+ "stock": 6,
  "promoEnd": "sunday",
  "endpoint": "",
  "pixel": ""
 };
 </script>
-<script src="app.js"></script><script>document.querySelector('#lamp button').onclick=function(){var l=document.getElementById('lamp'),o=l.classList.toggle('off');this.textContent=o?'Увімкнути світло':'Вимкнути світло';this.setAttribute('aria-pressed',!o)}</script>
-</body></html>
+<script src="lend.js"></script></body></html>
