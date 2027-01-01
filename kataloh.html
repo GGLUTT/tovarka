@@ -1,64 +1,32 @@
 <!doctype html>
-<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Каталог товарів для дому</title><meta name="description" content="Каталог із кошиком: кілька товарів в одному замовленні.">
-<meta property="og:title" content="Каталог товарів для дому"><meta property="og:description" content="Каталог із кошиком: кілька товарів в одному замовленні."><meta property="og:image" content="https://gglutt.github.io/tovarka/horihokil-s.webp"><meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23222'/%3E%3Cpath d='M9 12h14l-1.5 11h-11zM12.500 12a3.500 3.500 0 0 1 7 0' fill='none' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="base.css"><style>@font-face{font-family:Montserrat;src:url(montserrat-cyrillic.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+2116}@font-face{font-family:Montserrat;src:url(montserrat-latin.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+02BC,U+2000-206F,U+20AC}:root{--body:Montserrat;--head:Montserrat;--hw:800;--bg:#fff;--alt:#f2f4f8;--card:#fff;--ink:#10182b;--mut:#59637a;--line:#dfe4ee;--line2:#a9b3c8;--accent:#1f4bff;--on:#fff;--r:18px;--r2:12px}
-body{padding-bottom:84px}header{position:sticky;top:0;background:#fff;z-index:9;border-bottom:1px solid var(--line)}header .w{display:flex;justify-content:space-between;align-items:center;height:62px;font-weight:800;font-size:19px}header a{text-decoration:none;font-size:16px;padding:12px 0}
-.top{padding:32px 0 20px}.chips{display:flex;gap:8px;overflow-x:auto;padding:4px 20px 18px;margin:0 -20px;scrollbar-width:none}.chips button{flex:none;min-height:46px;padding:0 20px;border-radius:99px;border:1.5px solid var(--line2);background:none;font-weight:600;cursor:pointer}.chips button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:24px 12px}.grid article{display:flex;flex-direction:column}.grid article[hidden]{display:none}.grid .pic{position:relative}.grid .pic i{position:absolute;top:10px;left:10px;font-style:normal;font-weight:700;font-size:13px;background:#10182b;color:#fff;border-radius:8px;padding:4px 8px}.grid h3{margin:12px 0 2px;font-size:16px}.grid p{font-size:14px;color:var(--mut)}.grid .pr{display:flex;flex-wrap:wrap;gap:0 8px;align-items:baseline;margin:8px 0 10px;font-size:14px;color:var(--ink)}.grid .pr b{font-size:20px;white-space:nowrap}.grid .pr s{color:var(--mut);white-space:nowrap}.grid button{margin-top:auto;min-height:46px;border:0;border-radius:12px;background:var(--accent);color:#fff;font-weight:700;cursor:pointer}.grid button.in{background:#e5ebff;color:#1538c9}
-.ln{display:grid;grid-template-columns:56px 1fr auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}.ln img{border-radius:10px}.ln small{display:block;color:var(--mut)}.ln div:last-child{display:flex;align-items:center}.ln button{width:44px;height:44px;border:1.5px solid var(--line2);background:none;border-radius:10px;font-size:20px;cursor:pointer}.ln output{min-width:32px;text-align:center}
-@media(min-width:860px){.grid{grid-template-columns:repeat(3,1fr);gap:36px 24px}.top{padding:56px 0 24px}.chips{margin:0;padding-inline:0}.grid h3{font-size:19px}}</style></head><body>
-<p class="demo">Приклад: товар і ціни умовні. <a href="index.html">Усі шаблони</a></p>
-<header><div class="w">Магазин<a href="#order">Кошик: <span id="cnt">0</span></a></div></header><section class="top"><div class="w"><h1>Корисне для дому, авто й себе</h1></div></section><section style="padding-top:0"><div class="w"><div class="chips"><button type="button" aria-pressed="true" data-c="Усе">Усе</button><button type="button" aria-pressed="false" data-c="Дім">Дім</button><button type="button" aria-pressed="false" data-c="Кухня">Кухня</button><button type="button" aria-pressed="false" data-c="Авто">Авто</button><button type="button" aria-pressed="false" data-c="Одяг">Одяг</button></div><div class="grid"><article data-c="Кухня"><a class="pic" href="horihokil.html"><img src="horihokil-s.webp" alt="Горіхокол" width="560" height="560"><i>−39%</i></a><h3>Горіхокол</h3><p>Колеться в закритій колбі</p><div class="pr"><b>399 грн</b><s>649 грн</s></div><button type="button" data-add="TV-101">У кошик</button></article><article data-c="Дім"><a class="pic" href="sitka.html"><img src="sitka-s.webp" alt="Москітна сітка 180×150" width="560" height="560"><i>−33%</i></a><h3>Москітна сітка 180×150</h3><p>180 × 150 см, на липучці</p><div class="pr"><b>299 грн</b><s>449 грн</s></div><button type="button" data-add="TV-102">У кошик</button></article><article data-c="Авто"><a class="pic" href="fara.html"><img src="fara-s.webp" alt="LED-фара 4 лінзи" width="560" height="560" loading="lazy"><i>−38%</i></a><h3>LED-фара 4 лінзи</h3><p>4 лінзи, металевий корпус</p><div class="pr"><b>549 грн</b><s>890 грн</s></div><button type="button" data-add="TV-103">У кошик</button></article><article data-c="Дім"><a class="pic" href="chokhol.html"><img src="chokhol-s.webp" alt="Чохол на крісло" width="560" height="560" loading="lazy"><i>−30%</i></a><h3>Чохол на крісло</h3><p>Стьобаний, з кишенями</p><div class="pr"><b>899 грн</b><s>1290 грн</s></div><button type="button" data-add="TV-104">У кошик</button></article><article data-c="Одяг"><a class="pic" href="bluzka.html"><img src="bluzka-s.webp" alt="Блузка в горошок" width="560" height="560" loading="lazy"><i>−33%</i></a><h3>Блузка в горошок</h3><p>XL–5XL, вільний крій</p><div class="pr"><b>799 грн</b><s>1190 грн</s></div><button type="button" data-add="TV-105">У кошик</button></article><article data-c="Дім"><a class="pic" href="shtora.html"><img src="shtora-s.webp" alt="Штора блекаут" width="560" height="560" loading="lazy"><i>−35%</i></a><h3>Штора блекаут</h3><p>Без карниза і свердління</p><div class="pr"><b>449 грн</b><s>690 грн</s></div><button type="button" data-add="TV-106">У кошик</button></article></div></div></section><section><div class="w"><h2>Як замовити</h2><ol class="how"><li><h3>Залиште заявку</h3><p class="mut">Потрібні лише ім’я та телефон</p></li><li><h3>Підтвердьте замовлення</h3><p class="mut">Менеджер зателефонує й уточнить місто</p></li><li><h3>Заберіть посилку</h3><p class="mut">На пошті або в поштоматі</p></li><li><h3>Оплатіть</h3><p class="mut">Після огляду товару</p></li></ol></div></section><section class="alt" id="order"><div class="w split top"><div><h2>Ваше замовлення</h2><div id="lines"></div><ul class="trust"><li>Оплата при отриманні</li><li>Доставка Новою поштою, 1–3 дні</li><li>Обмін і повернення 14 днів</li></ul></div><form class="order" method="post"><label class="fld"><span>Ім’я</span><input name="name" autocomplete="name" maxlength="60" required><small>Напишіть, як до вас звертатися</small></label><label class="fld"><span>Телефон</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+38 0__ ___ __ __" maxlength="20" required><small>Перевірте номер, має бути 10 цифр: 0XX XXX XX XX</small></label><input name="site" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px"><div class="sum">Разом<b data-sum></b></div><button class="btn" type="submit">Оформити замовлення</button><p class="fail" role="alert">Заявка не відправилась. Спробуйте ще раз або зателефонуйте нам.</p><p class="agree">Натискаючи кнопку, ви погоджуєтеся з <a href="policy.html">політикою конфіденційності</a></p></form></div></section><footer><div class="w"><p>Продавець: назва ФОП, код, телефон, адреса</p><p><a href="policy.html">Політика конфіденційності</a></p></div></footer><div class="bar" id="cb"><b data-sum></b><a class="btn" href="#order">До кошика</a></div><script>
-/* ТОВАРИ КАТАЛОГУ. Щоб прибрати або додати товар: зміни рядок тут і картку вище. */
-var GOODS=[
- {
-  "id": "TV-101",
-  "name": "Горіхокол",
-  "price": 399,
-  "img": "horihokil-s.webp"
- },
- {
-  "id": "TV-102",
-  "name": "Москітна сітка 180×150",
-  "price": 299,
-  "img": "sitka-s.webp"
- },
- {
-  "id": "TV-103",
-  "name": "LED-фара 4 лінзи",
-  "price": 549,
-  "img": "fara-s.webp"
- },
- {
-  "id": "TV-104",
-  "name": "Чохол на крісло",
-  "price": 899,
-  "img": "chokhol-s.webp"
- },
- {
-  "id": "TV-105",
-  "name": "Блузка в горошок",
-  "price": 799,
-  "img": "bluzka-s.webp"
- },
- {
-  "id": "TV-106",
-  "name": "Штора блекаут",
-  "price": 449,
-  "img": "shtora-s.webp"
- }
-];
-var cart={};try{cart=JSON.parse(localStorage.getItem('cart')||'{}')}catch(e){}
-window.SHOP={id:"CAT",name:"Каталог",price:0,old:0,currency:"грн",promoEnd:"",endpoint:"",pixel:"",cart:function(){return GOODS.filter(function(g){return cart[g.id]}).map(function(g){return{id:g.id,name:g.name,option:"",price:g.price,qty:cart[g.id]}})}};
-</script><script src="app.js"></script><script>
-(function(){var $=function(q){return [].slice.call(document.querySelectorAll(q))},L=document.getElementById('lines'),B=document.getElementById('cb');
-function set(id,n){if(n>0)cart[id]=Math.min(20,n);else delete cart[id];try{localStorage.setItem('cart',JSON.stringify(cart))}catch(e){}draw()}
-function draw(){var it=SHOP.cart(),c=0,s=0;L.textContent='';it.forEach(function(i){c+=i.qty;s+=i.price*i.qty;var g=GOODS.filter(function(x){return x.id===i.id})[0],d=document.createElement('div');d.className='ln';d.innerHTML='<img src="'+g.img+'" alt="" width="56" height="56"><div>'+g.name+'<small>'+SHOPFMT(g.price)+'</small></div><div><button type="button" aria-label="Менше">−</button><output>'+i.qty+'</output><button type="button" aria-label="Більше">+</button></div>';var b=d.querySelectorAll('button');b[0].onclick=function(){set(i.id,i.qty-1)};b[1].onclick=function(){set(i.id,i.qty+1)};L.appendChild(d)});
-if(!it.length)L.innerHTML='<p class="mut">Кошик порожній. Додайте товар із каталогу.</p>';document.getElementById('cnt').textContent=c;$('[data-sum]').forEach(function(e){e.textContent=SHOPFMT(s)});$('[data-add]').forEach(function(b){var q=cart[b.dataset.add];b.classList.toggle('in',!!q);b.textContent=q?'У кошику: '+q:'У кошик'});document.querySelector('form.order button[type=submit]').disabled=!c;B.classList.toggle('on',!!c&&!vis)}
-var vis=false;if('IntersectionObserver'in window)new IntersectionObserver(function(e){vis=e[0].isIntersecting;draw()}).observe(document.getElementById('order'));
-$('[data-add]').forEach(function(b){b.onclick=function(){set(b.dataset.add,(cart[b.dataset.add]||0)+1)}});
-$('.chips button').forEach(function(b){b.onclick=function(){$('.chips button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});$('.grid article').forEach(function(a){a.hidden=b.dataset.c!=='Усе'&&a.dataset.c!==b.dataset.c})}});
-window.addEventListener('pageshow',function(){setTimeout(draw)});draw()})()
-</script></body></html>
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Речі для дому, кухні й авто</title><meta name="description" content="Речі для дому, кухні й авто. Кілька товарів в одному замовленні, оплата при отриманні.">
+<meta property="og:title" content="Речі для дому, кухні й авто"><meta property="og:description" content="Речі для дому, кухні й авто. Кілька товарів в одному замовленні, оплата при отриманні."><meta property="og:image" content="https://gglutt.github.io/tovarka/k-hero.webp"><meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2314231b'/%3E%3Cpath d='M9 12h14l-1.5 11h-11zM12.5 12a3.5 3.5 0 0 1 7 0' fill='none' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E"><link rel="preload" as="image" href="k-hero.webp"><link rel="stylesheet" href="kataloh.css"></head><body>
+<p class="demo">Приклад: товари й ціни умовні. <a href="index.html">Усі шаблони</a></p>
+<header class="head"><div class="w"><b>Назва магазину</b><a href="#order"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4zM3 6h18M16 10a4 4 0 0 1-8 0"/></svg>Кошик<span id="cnt">0</span></a></div></header>
+<main>
+<section class="hero"><img src="k-hero.webp" alt="Блекаут-штора повністю закриває вікно" width="1024" height="1024" fetchpriority="high"><div class="t"><h1>Хай сонце почекає</h1><p>Блекаут-штора без свердління, від 449 грн</p><button type="button" data-buy="TV-106">Обрати розмір</button></div></section>
+<ul class="facts w"><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></svg>Оплата при отриманні</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2M15 18H9M19 18h2a1 1 0 0 0 1-1v-3.650a1 1 0 0 0-.22-.624l-3.480-4.350A1 1 0 0 0 17.520 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg>Новою поштою за 1–3 дні</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.750 9.750 0 0 0-6.740 2.740L3 8"/><path d="M3 3v5h5"/></svg>Повернення 14 днів</li></ul>
+<section class="cat w" id="catalog"><h2>Для дому, кухні й авто</h2><p id="till"></p><div class="tabs" role="group" aria-label="Розділи каталогу"></div><div class="grid"></div></section>
+<section class="how w"><h2>Як замовити</h2><ol><li><h3>Складіть чек</h3><p>Додайте товари, залиште ім’я та телефон</p></li><li><h3>Підтвердьте</h3><p>Менеджер зателефонує й запитає місто</p></li><li><h3>Заберіть посилку</h3><p>У відділенні або поштоматі</p></li><li><h3>Оплатіть</h3><p>Після того, як оглянете товар</p></li></ol></section>
+<section class="order" id="order"><div class="w"><div class="check"><h2>Ваше замовлення</h2><time></time><div id="lines" aria-live="polite"></div><div class="tot"><div><span>Доставка</span><span>за тарифом пошти</span></div><div class="big"><span>До сплати</span><b data-sum></b></div></div></div>
+<form method="post"><h2>Куди зателефонувати</h2><label>Ім’я<input name="name" autocomplete="name" maxlength="60" required><small>Напишіть, як до вас звертатися</small></label><label>Телефон<input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+380 __ ___ __ __" maxlength="20" required><small>Перевірте номер: потрібно 10 цифр, наприклад 067 123 45 67</small></label><input class="hp" name="site" tabindex="-1" autocomplete="off" aria-hidden="true"><button class="send" type="submit">Оформити замовлення</button><p class="fail" role="alert" hidden>Заявка не відправилась. Спробуйте ще раз або зателефонуйте нам.</p><p class="agree">Натискаючи кнопку, ви погоджуєтесь із <a href="policy.html">політикою конфіденційності</a></p></form></div></section>
+</main>
+<footer><div class="w"><p>Продавець: назва ФОП, код, телефон, адреса</p><p><a href="policy.html">Політика конфіденційності</a></p></div></footer>
+<div class="bar"><div class="w"><div><small id="bn"></small><b data-sum></b></div><a href="#order">До замовлення</a></div></div>
+<dialog aria-labelledby="dh"><div class="h"><div><h2 id="dh"></h2><p></p></div><button class="x" type="button" aria-label="Закрити"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button></div><div id="ops"></div></dialog>
+<script>
+/* ТОВАРИ. Один рядок = одна картка: додайте, приберіть або змініть тут, сторінка перебудується сама.
+   wide: широка картка. options: варіанти, у кожного може бути своя ціна. page: сторінка товару, можна прибрати.
+   promoEnd: справжня дата кінця акції, наприклад "2027-01-31T23:59:59" ("sunday" = найближча неділя, "" = без акції).
+   endpoint: "order.php", коли сайт на хостингу. pixel: номер пікселя Meta. */
+window.SHOP={currency:"грн",promoEnd:"sunday",endpoint:"",pixel:"",goods:[
+{id:"TV-104",name:"Чохол на крісло",note:"Стьобаний, з кишенями для пульта й книжки",cat:"Дім",price:899,old:1390,img:"k-chokhol.webp",page:"chokhol.html",cls:"chokhol",wide:true,ask:"Оберіть колір",options:[{id:"TV-104-G",name:"Сірий"},{id:"TV-104-B",name:"Бежевий"}]},
+{id:"TV-101",name:"Горіхокол",note:"Ядро ціле, шкаралупа в колбі",cat:"Кухня",price:399,old:649,img:"k-horihokil.webp",page:"horihokil.html",cls:"horihokil"},
+{id:"TV-102",name:"Москітна сітка",note:"180 × 150 см, на липучці",cat:"Дім",price:299,old:449,img:"k-sitka.webp",page:"sitka.html",cls:"sitka"},
+{id:"TV-103",name:"LED-фара",note:"Чотири лінзи, алюмінієвий корпус",cat:"Авто",price:549,old:890,img:"k-fara.webp",page:"fara.html",cls:"fara",wide:true},
+{id:"TV-105",name:"Блузка в горошок",note:"XL–5XL, вільний крій",cat:"Одяг",price:799,old:1290,img:"k-bluzka.webp",page:"bluzka.html",cls:"bluzka",ask:"Оберіть розмір",options:[{id:"TV-105-XL",name:"XL"},{id:"TV-105-2XL",name:"2XL"},{id:"TV-105-3XL",name:"3XL"},{id:"TV-105-4XL",name:"4XL"},{id:"TV-105-5XL",name:"5XL"}]},
+{id:"TV-106",name:"Блекаут-штора",note:"Без карниза і свердління",cat:"Дім",price:449,old:720,img:"k-shtora.webp",page:"shtora.html",cls:"shtora",ask:"Оберіть розмір",options:[{id:"TV-106-S",name:"145 × 100 см",price:449},{id:"TV-106-L",name:"145 × 200 см",price:649}]}
+]};
+</script><script src="kataloh.js"></script></body></html>
